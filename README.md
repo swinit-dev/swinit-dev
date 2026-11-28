@@ -14,6 +14,10 @@ Not satisfied with that, I created the actual exploit: `c00lgui Reborn by x_c00l
 
 Eventually, I decided to change direction and focus on operating system development AND Convergent Lomiri apps (Desktop `.deb` and Mobile `.click`)... because why not?
 
+## 🛠️ Projects
+
+- [lomiri-info-app](https://github.com/swinit-dev/lomiri-info-app) (`Info`)
+
 ## ⚙️ My OS
 
 I use [Debian](https://www.debian.org/) 13 in my [Dell Inspiron 14R 5437](https://www.dell.com/support/product-details/pt-br/product/inspiron-14r-5437/overview) with [Lomiri Desktop](https://lomiri.com/). And I use [Ubuntu Touch](https://www.ubuntu-touch.io/) 24.04 on my [Xiaomi](https://www.mi.com/) REDMI NOTE 8 (Ginkgo).
