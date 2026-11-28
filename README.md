@@ -20,7 +20,7 @@ Eventually, I decided to change direction and focus on operating system developm
 
 ## ⚙️ My OS
 
-<img src="./debian5437.svg" width="400" alt="debian5437">
+<img src="./debian5437.png" width="400" alt="debian5437">
 
 I use [Debian](https://www.debian.org/) 13 in my [Dell Inspiron 14R 5437](https://www.dell.com/support/product-details/pt-br/product/inspiron-14r-5437/overview) with [Lomiri Desktop](https://lomiri.com/). And I use [Ubuntu Touch](https://www.ubuntu-touch.io/) 24.04 on my [Xiaomi](https://www.mi.com/) REDMI NOTE 8 (Ginkgo).
 
