@@ -16,6 +16,7 @@ Eventually, I decided to change direction and focus on operating system developm
 
 ## 🛠️ Projects
 
+- [YouTouch](https://github.com/swinit-dev/YouTouch)
 - [lomiri-info-app](https://github.com/swinit-dev/lomiri-info-app) (`Info`)
 
 ## ⚙️ My OS
