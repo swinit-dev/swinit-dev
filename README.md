@@ -25,7 +25,7 @@ Eventually, I decided to change direction and focus on operating system developm
     <td align="center" valign="middle">
       <img src="./debian5437.png" width="500" alt="Debian 13 on Dell Inspiron 14R 5437">
       <br>
-      <strong>Debian 13 — Desktop</strong>
+      <strong>Debian 13 — Desktop (OUTDATED SCREENSHOT)</strong>
     </td>
     <td align="center" valign="middle">
       <img src="./ubuntu-phablet.png" width="220" alt="Ubuntu Touch 24.04 on Redmi Note 8">
@@ -35,7 +35,7 @@ Eventually, I decided to change direction and focus on operating system developm
   </tr>
 </table>
 
-I use [Debian](https://www.debian.org/) 13 in my [Dell Inspiron 14R 5437](https://www.dell.com/support/product-details/pt-br/product/inspiron-14r-5437/overview) with [Lomiri Desktop](https://lomiri.com/). And I use [Ubuntu Touch](https://www.ubuntu-touch.io/) 24.04 on my [Xiaomi](https://www.mi.com/) REDMI NOTE 8 (Ginkgo).
+I use [Debian](https://www.debian.org/) 13 in my [Dell Inspiron 14R 5437](https://www.dell.com/support/product-details/pt-br/product/inspiron-14r-5437/overview) with [GNOME](https://www.gnome.org/). And I use [Ubuntu Touch](https://www.ubuntu-touch.io/) 24.04 on my [Xiaomi](https://www.mi.com/) REDMI NOTE 8 (Ginkgo).
 
 ## 👑️ I'm owner of...
 
