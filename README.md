@@ -14,7 +14,7 @@ Not satisfied with that, I created the actual exploit: `c00lgui Reborn by x_c00l
 
 Eventually, I decided to change direction and focus on operating system development AND Lomiri/Ubuntu Touch apps... because why not?
 
-## 🛠️ Projects
+## 🛠️ Personal projects
 
 - [YouTouch](https://github.com/swinit-dev/YouTouch)
 
