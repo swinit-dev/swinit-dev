@@ -16,7 +16,17 @@ Eventually, I decided to change direction and focus on operating system developm
 
 ## 🛠️ Personal projects
 
-- [YouTouch](https://github.com/swinit-dev/YouTouch)
+### uGinkgo
+
+*Porting Ubuntu Touch to Ginkgo*
+
+**Repository:** https://github.com/swinit-dev/uGinkgo
+
+### YouTouch
+
+*The native YouTube app for Ubuntu Touch*
+
+**Repository:** https://github.com/swinit-dev/YouTouch
 
 ## ⚙️ My OS
 
