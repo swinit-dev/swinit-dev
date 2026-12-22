@@ -18,7 +18,7 @@ Eventually, I decided to change direction and focus on operating system developm
 
 ### GinkgoTouch
 
-*Porting Ubuntu Touch to Ginkgo*
+*Porting Ubuntu Touch to Ginkgo* - *(The repository will be transferred soon)*
 
 **Repository:** https://github.com/swinit-dev/GinkgoTouch
 
@@ -52,6 +52,7 @@ I use [Debian](https://www.debian.org/) 13 in my [Dell Inspiron 14R 5437](https:
 > [!NOTE]
 > Sysrchive is an archive of discontinued projects, preserved for historical and archival purposes.
 
+- [OpenGinkgo](https://github.com/OpenGinkgo)
 - [Thz Team](https://github.com/ThzTeam)
 - [InnerPy](https://github.com/InnerPy)
 - [Soulstale](https://github.com/Soulstale)
