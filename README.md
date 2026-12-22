@@ -16,11 +16,11 @@ Eventually, I decided to change direction and focus on operating system developm
 
 ## 🛠️ Personal projects
 
-### uGinkgo
+### GinkgoTouch
 
 *Porting Ubuntu Touch to Ginkgo*
 
-**Repository:** https://github.com/swinit-dev/uGinkgo
+**Repository:** https://github.com/swinit-dev/GinkgoTouch
 
 ### YouTouch
 
