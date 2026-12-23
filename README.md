@@ -16,12 +16,6 @@ Eventually, I decided to change direction and focus on operating system developm
 
 ## 🛠️ Personal projects
 
-### GinkgoTouch
-
-*Porting Ubuntu Touch to Ginkgo* - *(The repository will be transferred soon)*
-
-**Repository:** https://github.com/swinit-dev/GinkgoTouch
-
 ### YouTouch
 
 *The native YouTube app for Ubuntu Touch*
