@@ -27,14 +27,14 @@ Eventually, I decided to change direction and focus on operating system developm
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="./debian5437.png" width="500" alt="Debian 13 on Dell Inspiron 14R 5437">
+      <img src="./debian.png" width="500" alt="Debian 13 on Dell Inspiron 14R 5437">
       <br>
-      <strong>Debian — Desktop (OUTDATED SCREENSHOT)</strong>
+      <strong>Debian — Desktop</strong>
     </td>
     <td align="center" valign="middle">
-      <img src="./ubuntu-phablet.png" width="220" alt="Ubuntu Touch 24.04 on Redmi Note 8">
+      <img src="./droidian.png" width="220" alt="Ubuntu Touch 24.04 on Redmi Note 8">
       <br>
-      <strong>Droidian — Mobile (OUTDATED SCREENSHOT)</strong>
+      <strong>Droidian — Mobile</strong>
     </td>
   </tr>
 </table>
