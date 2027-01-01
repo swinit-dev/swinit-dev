@@ -27,12 +27,12 @@ Eventually, I decided to change direction and focus on operating system developm
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="./debian.png" width="500" alt="Debian 13 on Dell Inspiron 14R 5437">
+      <img src="./debian.png" width="500" alt="Debian on Dell Inspiron 14R 5437">
       <br>
       <strong>Debian — Desktop</strong>
     </td>
     <td align="center" valign="middle">
-      <img src="./droidian.png" width="220" alt="Ubuntu Touch 24.04 on Redmi Note 8">
+      <img src="./droidian.png" width="220" alt="Droidian on Redmi Note 8 (Ginkgo)">
       <br>
       <strong>Droidian — Mobile</strong>
     </td>
